@@ -3,6 +3,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00FF88&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Next.js+%26+C%2B%2B+Builder;Linux+Customizer+%26+Creator" alt="Typing SVG" />
 </p>
 
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" alt="3D Contribution Graph" width="100%" />
+</p>
 ---
 
 ### Tech Stack
