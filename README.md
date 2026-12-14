@@ -1,6 +1,6 @@
 <!-- ═══════════════ BANNER ═══════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:0099FF,100:7B2FFF&height=220&section=header&text=Hey%2C%20I%27m%20Dhairya&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20C%2B%2B%20Tinkerer%20%E2%80%A2%20Linux%20Creator&descSize=18&descAlignY=60&animation=fadeIn" alt="Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF88,50:0099FF,100:7B2FFF&height=220&section=header&text=Hey%2C%20I'm%20Dhairya&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20C%2B%2B%20Tinkerer%20%E2%80%A2%20Linux%20Creator&descSize=18&descAlignY=60&animation=fadeIn" alt="Banner" />
 </p>
 
 <!-- ═══════════════ TYPING HEADER ═══════════════ -->
@@ -43,6 +43,7 @@ const dhairya = {
   funFact:    "My terminal looks better than most people's desktops 🐧",
   lookingFor: "Open-source collaborations & interesting problems"
 };
+```
 
 <table align="center">
   <tr>
